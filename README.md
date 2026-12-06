@@ -2,7 +2,7 @@
 # **Basilisk: Portable Gaming Browser**  [![Sponsor](https://img.shields.io/badge/Sponsor-GitHub-ea4aaa)](https://github.com/sponsors/Belthazor86)
 
 
-Origin: A basilisk is a legendary reptile reputed to be a serpent king, who causes any being to die when glanced at **[more](https://en.wikipedia.org/wiki/Basilisk)**
+Origin: A basilisk is a legendary serpent or reptile from European mythology and medieval bestiaries said to kill with a single gaze, breath, or venom **[more](https://en.wikipedia.org/wiki/Basilisk)**
 
 Description: Basilisk is a portable gaming browser specifically optimized for the Elysium web platform.
 
