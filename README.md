@@ -39,11 +39,13 @@ graph TD
 
 **Project Guidelines**
 
-> 🚀 **Continuous improvement :** An ongoing effort to enhance Basilisk.
+> 🚀 **Continuous improvement:** An ongoing effort to enhance Basilisk.
 > 
 > 📝 **Usage:** Basilisk is for personal use only.
 >
 > 🆘 **Help:** If you have any issues with Basilisk please reach out politely in GitHub Discussions
+>
+> 🛡️ **Security:** Basilisk is scanned with VirusTotal.
 
 ---
 
