@@ -7,9 +7,11 @@ Basilisk is a portable gaming browser specifically optimized for the Elysium web
 
 **Key Features**
 
-* **Gaming Optimized:** Fine-tuned for smooth playback of Flash and HTML5 games.
+* **Gaming Optimized:** Fine-tuned for smooth playback of Flash, HTML5 and Retro gaming.
 * **100% Portable:** Runs directly without installation perfect for USB drives.
 * **Client/Server Architecture:** Built with client and server functionality.
+* **App Detection:** Automatic detection of the Apps in its ecosystem
+* **Multiple Websites:** Add multiple websites in the websites folder 
 
 ---
 
